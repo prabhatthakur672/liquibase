@@ -1,0 +1,26 @@
+<html><body><pre>
+databaseChangeLog:
+  - changeSet:
+      id: V009-create-new-test-table
+      author: prabhat
+      changes:
+        - createTable:
+            tableName: testnew
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+              - column:
+                  name: name
+                  type: VARCHAR(255)
+        - tagDatabase:
+            tag: v01_new_test
+
+      rollback:
+        - dropTable:
+            tableName: testnew
+
+</pre></body></html>

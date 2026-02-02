@@ -1,0 +1,30 @@
+databaseChangeLog:
+  - changeSet:
+      id: V013-create-traffic-test-table
+      author: prabhat
+      changes:
+        - createTable:
+            tableName: traffic
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+              - column:
+                  name: name
+                  type: VARCHAR(255)
+        - tagDatabase:
+            tag: v01_traffic
+
+      rollback:
+        - dropTable:
+            tableName: traffic
+
+  - changeSet:
+      id: V013-tag-v01-traffic-table
+      author: prabhat
+      changes:
+        - tagDatabase:
+            tag: v01_tag_traffic

@@ -1,0 +1,36 @@
+databaseChangeLog:
+  - changeSet:
+      id: 5
+      author: prabhat
+      changes:
+        - createTable:
+            tableName: profile
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: name
+                  type: VARCHAR(255)
+                  constraints:
+                    nullable: false
+      rollback:
+        - dropTable:
+            tableName: profile
+
+      preConditions:
+        - onFail: CONTINUE
+          dbms:
+            type: postgresql
+
+  # New changeset just for tagging
+  - changeSet:
+      id: 1_tag
+      author: prabhat
+      changes:
+        - tagDatabase:
+            tag: "release_1_0_profile"

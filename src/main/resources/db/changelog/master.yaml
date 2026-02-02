@@ -1,0 +1,70 @@
+databaseChangeLog:
+  - include:
+      file: app-changelog/V001-create-user-table.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: app-changelog/V002-create-product-table.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: app-changelog/V003-add-age-in-user-table.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: app-changelog/V004-add-mrp-in-product-table.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: app-changelog/V005-create-profile-table.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: app-changelog/V006-create-sample-table.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: app-changelog/V007-add-address-column-in-sample.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: app-changelog/V008-create-test-table.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: app-changelog/V009-create-test-new-table.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: app-changelog/V010-create-order-table.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: app-changelog/V11-create-order-test-table.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: app-changelog/V012-add-column-rename-column.yaml
+      relativeToChangelogFile: true
+  - include:
+      file: app-changelog/V013-create-traffic-table.yaml
+      relativeToChangelogFile: true
+#  - include:
+#      file: app-changelog/V014-create-check-table.yaml
+#      relativeToChangelogFile: true
+#  - include:
+#      file: app-changelog/V015-create-new-check-table.yaml
+#      relativeToChangelogFile: true
+#  - include:
+#      file: app-changelog/V015-create-new-check-table.yaml
+#      relativeToChangelogFile: true
+
+
+
+
+#databaseChangeLog:
+#  - include:
+#      file: db/changelog/app-changelog/V001-create-user-table.yaml
+#  - include:
+#      file: db/changelog/app-changelog/V002-create-product-table.yaml
+#  - include:
+#      file: db/changelog/app-changelog/V003-add-age-in-user-table.yaml
+#  - include:
+#      file: db/changelog/app-changelog/V004-add-mrp-in-product-table.yaml
+#  - include:
+#      file: db/changelog/app-changelog/V005-create-profile-table.yaml
+#  - include:
+#      file: db/changelog/app-changelog/V006-create-sample-table.yaml
+#  - include:
+#      file: db/changelog/app-changelog/V007-add-address-column-in-sample.yaml
+#  - include:
+#      file: db/changelog/app-changelog/V008-create-test-table.yaml

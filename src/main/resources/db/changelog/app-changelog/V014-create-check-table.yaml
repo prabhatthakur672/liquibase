@@ -1,0 +1,24 @@
+databaseChangeLog:
+  - changeSet:
+      id: V014-create-check-table
+      author: prabhat
+      changes:
+        - createTable:
+            tableName: check
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+              - column:
+                  name: name
+                  type: VARCHAR(255)
+        - tagDatabase:
+            tag: v01_check
+
+      rollback:
+        - dropColumn:
+            tableName: check
+            columnName: name

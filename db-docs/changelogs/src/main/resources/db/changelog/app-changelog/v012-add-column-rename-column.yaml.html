@@ -1,0 +1,57 @@
+<html><body><pre>
+databaseChangeLog:
+  - changeSet:
+      id: V012-column-update
+      author: prabhat
+      changes:
+        - addColumn:
+            tableName: products
+            columns:
+              - column:
+                  name: company
+                  type: VARCHAR(255)
+
+        - renameColumn:
+            tableName: profile
+            oldColumnName: name
+            newColumnName: profilename
+
+        - tagDatabase:
+            tag: v012_add_company_column
+
+      rollback:
+        - dropColumn:
+            tableName: products
+            columnName: company
+        - renameColumn:
+            tableName: profile
+            oldColumnName: profilename
+            newColumnName: name
+
+  - changeSet:
+      id: v012-create-payment-table
+      author: prabhat
+      changes:
+        - createTable:
+            tableName: payment
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+        - tagDatabase:
+            tag: v012_create_payment_table
+      rollback:
+        - dropTable:
+            tableName: payment
+
+  - changeSet:
+      id: v012-tag
+      author: prabhat
+      changes:
+        - tagDatabase:
+            tag: v012_tag
+
+</pre></body></html>

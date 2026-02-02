@@ -1,0 +1,30 @@
+databaseChangeLog:
+  - changeSet:
+      id: V010-create-order-table
+      author: prabhat
+      changes:
+        - createTable:
+            tableName: order
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+              - column:
+                  name: name
+                  type: VARCHAR(255)
+        - tagDatabase:
+            tag: v01_order
+
+      rollback:
+        - dropTable:
+            tableName: order
+
+  - changeSet:
+      id: V010-tag-v01-new-test
+      author: prabhat
+      changes:
+        - tagDatabase:
+            tag: v01_roll_order

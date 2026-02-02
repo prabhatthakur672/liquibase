@@ -1,0 +1,20 @@
+databaseChangeLog:
+- changeSet:
+    id: 1769853165461-1
+    author: pt672 (generated)
+    changes:
+    - dropTable:
+        tableName: order
+- changeSet:
+    id: 1769853165461-2
+    author: pt672 (generated)
+    changes:
+    - dropTable:
+        tableName: ordertest
+- changeSet:
+    id: 1769853165461-3
+    author: pt672 (generated)
+    changes:
+    - dropTable:
+        tableName: testnew
+

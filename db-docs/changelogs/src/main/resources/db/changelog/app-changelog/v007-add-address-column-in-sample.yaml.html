@@ -1,0 +1,26 @@
+<html><body><pre>
+databaseChangeLog:
+  - changeSet:
+      id: 3
+      author: prabhat
+
+      changes:
+        - addColumn:
+            tableName: sample
+            columns:
+              - column:
+                  name: address
+                  type: VARCHAR(255)
+                  constraints:
+                    nullable: false
+
+        # Tag DB after this change
+        - tagDatabase:
+            tag: "release_2_1_add_address"
+
+      rollback:
+        - dropColumn:
+            tableName: sample
+            columnName: address
+
+</pre></body></html>

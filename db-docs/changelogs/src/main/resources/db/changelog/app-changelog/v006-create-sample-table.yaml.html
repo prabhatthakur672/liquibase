@@ -1,0 +1,30 @@
+<html><body><pre>
+databaseChangeLog:
+  - changeSet:
+      id: 6
+      author: prabhat
+      changes:
+        - createTable:
+            tableName: sample
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: name
+                  type: VARCHAR(255)
+                  constraints:
+                    nullable: false
+        - tagDatabase:
+            tag: "release_2_0_sample"
+
+      rollback:
+        - dropTable:
+            tableName: sample
+
+
+</pre></body></html>
